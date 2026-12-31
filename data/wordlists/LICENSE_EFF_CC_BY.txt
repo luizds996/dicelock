@@ -1,0 +1,14 @@
+Electronic Frontier Foundation (EFF) Diceware Wordlists
+=======================================================
+
+The wordlists included in this directory:
+- eff_large_wordlist.txt (7,776 words, 5 dice per word)
+- eff_short_wordlist_1.txt (1,296 words, 4 dice per word)
+- eff_short_wordlist_2_0.txt (1,296 words, 4 dice per word, unique 3-char prefixes)
+
+Source: Electronic Frontier Foundation (EFF)
+URL: https://www.eff.org/dice
+License: Creative Commons Attribution 3.0 United States (CC BY 3.0 US)
+https://creativecommons.org/licenses/by/3.0/us/
+
+These wordlists are used unmodified from the official EFF publications.

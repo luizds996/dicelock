@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="obsidianBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1D22"/>
+      <stop offset="55%" stop-color="#111115"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7DF94"/>
+      <stop offset="48%" stop-color="#D9A84E"/>
+      <stop offset="100%" stop-color="#9A6D22"/>
+    </linearGradient>
+    <linearGradient id="goldSoft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F3D47E"/>
+      <stop offset="100%" stop-color="#B5832E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Obsidian rounded-square badge -->
+  <rect x="24" y="24" width="464" height="464" rx="96" fill="url(#obsidianBg)" stroke="url(#goldGrad)" stroke-width="14"/>
+  <!-- Subtle inner gold hairline -->
+  <rect x="48" y="48" width="416" height="416" rx="76" fill="none" stroke="url(#goldGrad)" stroke-opacity="0.32" stroke-width="3"/>
+
+  <!-- Vintage Padlock Shackle -->
+  <path d="M180 226 V174 C180 128 214 96 256 96 C298 96 332 128 332 174 V226"
+        fill="none" stroke="url(#goldGrad)" stroke-width="30" stroke-linecap="round"/>
+
+  <!-- Padlock Body (styled like a beveled Obsidian & Gold die) -->
+  <rect x="128" y="214" width="256" height="206" rx="34" fill="#141317" stroke="url(#goldGrad)" stroke-width="14"/>
+
+  <!-- Subtle 4 corner dice pips inlaid on the lock body -->
+  <circle cx="174" cy="258" r="11" fill="url(#goldSoft)" opacity="0.88"/>
+  <circle cx="338" cy="258" r="11" fill="url(#goldSoft)" opacity="0.88"/>
+  <circle cx="174" cy="376" r="11" fill="url(#goldSoft)" opacity="0.88"/>
+  <circle cx="338" cy="376" r="11" fill="url(#goldSoft)" opacity="0.88"/>
+
+  <!-- Center Vintage Keyhole -->
+  <circle cx="256" cy="296" r="24" fill="url(#goldGrad)"/>
+  <path d="M242 308 L234 366 C233 372 238 378 244 378 H268 C274 378 279 372 278 366 L270 308 Z" fill="url(#goldGrad)"/>
+</svg>
